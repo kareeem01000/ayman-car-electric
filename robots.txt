@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kareeem01000.github.io/ayman-car-electric/sitemap.xml
